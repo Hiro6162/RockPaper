@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Zel Games</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        
+        <h1>Rock - Paper - Scissors</h1>
+
+        <section class="choices">
+            <button onclick="playGame('rock')">👊</button>
+            <button onclick="playGame('paper')">✋🏻</button>
+            <button onclick="playGame('scissors')">✌🏻</button>
+        </section>
+
+        <section id="playerDisplay">PLAYER: </section>
+        <section id="computerDisplay">COMPUTER: </section>
+        <section id="resultDisplay"></section>
+
+
+        <section class="scoreDisplay">Player score:
+            <span id="playerScoreDisplay">0</span>
+        </section>
+        <section class="scoreDisplay">Computer score:
+            <span id="computerScoreDisplay">0</span>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
